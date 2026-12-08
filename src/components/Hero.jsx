@@ -1,3 +1,5 @@
+import OrderButton from './OrderButton'
+
 export default function Hero() {
   return (
     <section
@@ -49,6 +51,7 @@ export default function Hero() {
 
         {/* CTA Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <OrderButton label="Order Online" className="btn-primary w-full sm:w-auto text-center bg-blue-light hover:bg-blue-light/90" />
           <a href="#menu" className="btn-secondary w-full sm:w-auto text-center">
             View Full Menu
           </a>

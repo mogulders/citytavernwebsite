@@ -48,7 +48,7 @@ export default function SpotOnLandingModal() {
             Order Online
           </h2>
           <p className="font-body text-white/60 text-sm mb-7 leading-relaxed">
-            Skip the wait — order ahead for pickup or delivery through SpotOn.
+            Skip the wait — order ahead for pickup or delivery through DoorDash.
           </p>
 
           <button

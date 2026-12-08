@@ -10,16 +10,20 @@ function MenuCard({ item, onClick }) {
       aria-label={`${item.name} — tap to view details`}
       className="menu-card text-left w-full cursor-pointer focus-visible:ring-2 focus-visible:ring-orange-brand focus-visible:outline-none hover:ring-2 hover:ring-orange-brand/50 transition-all duration-200 overflow-hidden p-0"
     >
-      {item.image && (
-        <div className="w-full h-40 overflow-hidden rounded-t-lg">
+      <div className="w-full h-40 overflow-hidden rounded-t-lg">
+        {item.image ? (
           <img
             src={item.image}
             alt={item.name}
             loading="lazy"
             className="w-full h-full object-cover"
           />
-        </div>
-      )}
+        ) : (
+          <div className="w-full h-full bg-blue-dark/10 flex items-center justify-center border-b border-blue-dark/10">
+            <img src="/logo.jpeg" alt="" aria-hidden="true" className="w-20 h-20 rounded-full opacity-25 object-cover border-2 border-orange-brand/40" />
+          </div>
+        )}
+      </div>
       <div className="p-4">
         <div className="flex justify-between items-start gap-3">
           <h4 className="font-display font-bold text-blue-dark text-lg leading-tight">{item.name}</h4>
