@@ -495,27 +495,6 @@ export const menuCategories = [
     ],
   },
   {
-    id: 'beverages',
-    label: 'Beverages',
-    note: 'Soft drinks include free refills',
-    items: [
-      { name: 'Coca-Cola', price: 3.00, description: '', imageSource: 'doordash',
-        image: '/images/food/food-coca-cola.jpg', allergens: [] },
-      { name: 'Diet Coke', price: 3.00, description: '', imageSource: 'doordash',
-        image: '/images/food/food-diet-coke.jpg', allergens: [] },
-      { name: 'Sprite', price: 3.00, description: '', image: null, allergens: [] },
-      { name: 'Ginger Ale', price: 3.00, description: '', image: null, allergens: [] },
-      { name: 'Lemonade', price: 3.00, description: '', image: null, allergens: [] },
-      { name: 'Sweet Tea', price: 3.00, description: '', image: null, allergens: [] },
-      { name: 'Unsweet Tea', price: 3.00, description: '', image: null, allergens: [] },
-      { name: 'Cranberry', price: 3.00, description: '', image: null, allergens: [] },
-      { name: 'Liquid Death Still Water', price: 3.50, description: '', image: null, allergens: [] },
-      { name: 'Liquid Death Sparkling Water', price: 3.50, description: '', image: null, allergens: [] },
-      { name: 'Liquid Death Lime Sparkling', price: 3.50, description: '', image: null, allergens: [] },
-      { name: 'Liquid Death Dead Billionaire Tea', price: 3.50, description: '', image: null, allergens: [] },
-    ],
-  },
-  {
     id: 'draft-beer',
     label: 'Draft Beer',
     items: [
