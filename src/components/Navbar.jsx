@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import OrderButton from './OrderButton'
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -30,9 +31,10 @@ export default function Navbar() {
               {l.label}
             </a>
           ))}
+          <OrderButton label="Order Online" className="btn-primary !py-2 !px-5 !text-sm" />
           <a
             href="#contact"
-            className="btn-primary !py-2 !px-5 !text-sm"
+            className="btn-primary !py-2 !px-5 !text-sm bg-blue-light hover:bg-blue-light/90"
           >
             Visit Us
           </a>
@@ -63,6 +65,7 @@ export default function Navbar() {
               {l.label}
             </a>
           ))}
+          <OrderButton label="Order Online" className="btn-primary !text-sm !py-2 !px-4 text-center" />
         </div>
       )}
     </nav>

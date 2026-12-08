@@ -62,7 +62,7 @@ export default function ItemDetailModal({ item, onClose }) {
           </svg>
         </button>
 
-        <div className="flex-shrink-0 max-h-[40vh] overflow-hidden">
+        <div className="flex-shrink-0 h-56 max-h-[40vh] overflow-hidden">
           {item.image ? (
             <img src={item.image} alt={item.name} className="w-full h-full object-cover" />
           ) : (
@@ -71,7 +71,7 @@ export default function ItemDetailModal({ item, onClose }) {
               aria-label={`${item.name} — photo coming soon`}
               className="aspect-video w-full bg-blue-light/10 flex items-center justify-center border-b border-white/10"
             >
-              <img src="/logo.jpeg" alt="" aria-hidden="true" className="w-16 h-16 rounded-full opacity-15" />
+              <img src="/logo.jpeg" alt="" aria-hidden="true" className="w-20 h-20 rounded-full opacity-25 object-cover border-2 border-orange-brand/40" />
             </div>
           )}
         </div>
