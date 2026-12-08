@@ -7,6 +7,7 @@ export default function Navbar() {
   const links = [
     { label: 'Menu', href: '#menu' },
     { label: 'Happy Hour', href: '#happy-hour' },
+    { label: 'Gallery', href: '#gallery' },
     { label: 'Contact', href: '#contact' },
   ]
 
