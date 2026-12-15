@@ -25,11 +25,8 @@ function MenuCard({ item, onClick }) {
         )}
       </div>
       <div className="p-4">
-        <div className="flex justify-between items-start gap-3">
+        <div>
           <h4 className="font-display font-bold text-blue-dark text-lg leading-tight">{item.name}</h4>
-          <span className="font-display font-black text-orange-brand text-xl whitespace-nowrap flex-shrink-0">
-            {item.price === 0 ? 'MRKT' : `$${item.price.toFixed(2)}`}
-          </span>
         </div>
         {item.description && (
           <p className="font-body text-gray-500 text-sm mt-1.5 leading-relaxed line-clamp-2">{item.description}</p>

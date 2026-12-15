@@ -32,8 +32,6 @@ export default function ItemDetailModal({ item, onClose }) {
     return () => document.removeEventListener('keydown', onKey)
   }, [onClose])
 
-  const priceDisplay = item.price === 0 ? 'MRKT' : `$${item.price.toFixed(2)}`
-
   return createPortal(
     <div className="fixed inset-0 z-[60] flex items-center justify-center p-4">
       <div
@@ -81,7 +79,6 @@ export default function ItemDetailModal({ item, onClose }) {
             <h2 id="item-modal-title" className="font-display uppercase text-white text-3xl leading-tight">
               {item.name}
             </h2>
-            <p className="font-display text-orange-brand text-xl mt-1">{priceDisplay}</p>
           </div>
 
           {item.description ? (
