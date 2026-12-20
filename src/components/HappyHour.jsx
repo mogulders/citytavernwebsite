@@ -1,21 +1,23 @@
+import { UtensilsCrossed, Flame, Beer, Wine } from 'lucide-react'
+
 const deals = [
   {
-    icon: '🍗',
+    Icon: UtensilsCrossed,
     title: 'BOGO Appetizers',
     detail: 'Buy one, get one on all appetizers',
   },
   {
-    icon: '🥃',
+    Icon: Flame,
     title: '$2 Off Spirits',
     detail: 'All spirits discounted during happy hour',
   },
   {
-    icon: '🍺',
+    Icon: Beer,
     title: '$1 Off Beer',
     detail: 'Beer, ciders & seltzers — $1 off each',
   },
   {
-    icon: '🍷',
+    Icon: Wine,
     title: '$5 House Wine',
     detail: 'House wine — any glass, any time',
   },
@@ -61,16 +63,18 @@ export default function HappyHour() {
 
         {/* Deal Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {deals.map((deal) => (
+          {deals.map(({ Icon, title, detail }) => (
             <div
-              key={deal.title}
+              key={title}
               className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center hover:bg-white/20 transition-colors duration-200"
             >
-              <div className="text-5xl mb-3">{deal.icon}</div>
+              <div className="flex justify-center text-white mb-4">
+                <Icon size={40} strokeWidth={1.5} />
+              </div>
               <h3 className="font-display font-black uppercase text-white text-xl mb-2 tracking-wide">
-                {deal.title}
+                {title}
               </h3>
-              <p className="font-body text-white/70 text-sm leading-relaxed">{deal.detail}</p>
+              <p className="font-body text-white/70 text-sm leading-relaxed">{detail}</p>
             </div>
           ))}
         </div>
